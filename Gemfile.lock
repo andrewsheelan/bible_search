@@ -94,7 +94,7 @@ GEM
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
       uri (>= 0.13.1)
-    addressable (2.9.1)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     arbre (1.7.0)
       activesupport (>= 3.0.0)
@@ -240,7 +240,7 @@ GEM
       method_source (~> 1.0)
     pry-nav (1.0.0)
       pry (>= 0.9.10, < 0.15)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     puma (8.0.2)
       nio4r (~> 2.0)
     racc (1.8.1)
@@ -333,10 +333,10 @@ GEM
       rack (>= 2.0.9)
     webrick (1.9.2)
     webrobots (0.1.2)
-    websocket-driver (0.8.2)
+    websocket-driver (0.9.1)
       base64
-      websocket-extensions (>= 0.1.0)
-    websocket-extensions (0.2.0)
+      websocket-extensions (>= 0.2.0)
+    websocket-extensions (0.3.0)
     zeitwerk (2.8.2)
 
 PLATFORMS
